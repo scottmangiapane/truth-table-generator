@@ -5,3 +5,7 @@ Truth Table Generator is a simple web app to help users make truth tables quickl
 ## Demo
 
 https://scottmangiapane.com/truth-table-generator/
+
+## Screenshot
+
+![Truth table for the expression (AB)'C+D](screenshot.png)
