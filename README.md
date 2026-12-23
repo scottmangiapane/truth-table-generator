@@ -4,4 +4,4 @@ Truth Table Generator is a simple web app to help users make truth tables quickl
 
 ## Demo
 
-https://scottmangiapane.github.io/truth-table-generator
+https://scottmangiapane.com/truth-table-generator/
